@@ -25,21 +25,18 @@ The implementation supports:
 ---
 
 ## Technology Stack
-
+Dependencies are defined in `requirements.txt`
 - **Python 3.9+**
 - **Flask** – lightweight web framework
 - **cryptography** – industry-standard cryptographic primitives
 
-Dependencies are defined in `requirements.txt`:
-
-flask
-cryptography
-Project Structure
+Project Structure 
+```text
 .
 ├── ecdh.py              # Flask application and ECDH logic
 ├── requirements.txt     # Python dependencies
 └── README.md            # Project documentation
-
+```
 ---
 
 ## How It Works
@@ -62,25 +59,30 @@ The core ECDH logic selects the correct exchange mechanism based on curve type:
 ## Installation
 
 1. Clone the repository
+```text
 git clone https://github.com/your-username/ecdh-demo.git
 cd ecdh-demo
+```
 2. Create and activate a virtual environment (recommended)
+```text
 python -m venv venv
 source venv/bin/activate   # macOS / Linux
 venv\Scripts\activate      # Windows
-3. Install dependencies
-pip install -r requirements.txt
+```
+3. Install dependencies: `pip install -r requirements.txt`
 
 --- 
 
 ## Running the Application
 
-Start the Flask development server:
-
+Start the Flask development server: 
+```text 
 python ecdh.py
-By default, the application runs at:
-
+```
+By default, the application runs at: 
+```text 
 http://127.0.0.1:5000
+```
 The server runs in debug mode, which is appropriate for local development and demonstrations only.
 
 --- 
