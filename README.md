@@ -32,7 +32,6 @@ The implementation supports:
 
 Dependencies are defined in `requirements.txt`:
 
-```text
 flask
 cryptography
 Project Structure
@@ -41,7 +40,10 @@ Project Structure
 ├── requirements.txt     # Python dependencies
 └── README.md            # Project documentation
 
+---
+
 ## How It Works
+
 At a high level, the application performs the following steps:
 
 1. Alice and Bob each generate an elliptic curve key pair
@@ -55,7 +57,10 @@ The core ECDH logic selects the correct exchange mechanism based on curve type:
 - ec.ECDH() for NIST curves
 - Direct exchange for X25519
 
+--- 
+
 ## Installation
+
 1. Clone the repository
 git clone https://github.com/your-username/ecdh-demo.git
 cd ecdh-demo
@@ -66,7 +71,10 @@ venv\Scripts\activate      # Windows
 3. Install dependencies
 pip install -r requirements.txt
 
+--- 
+
 ## Running the Application
+
 Start the Flask development server:
 
 python ecdh.py
@@ -75,13 +83,16 @@ By default, the application runs at:
 http://127.0.0.1:5000
 The server runs in debug mode, which is appropriate for local development and demonstrations only.
 
+--- 
+
 ## Security Notes
+
 - This project is not hardened for production use
 - Debug mode is enabled
 - Secrets are displayed as hashes for demonstration only
 - No authentication, authorization, or transport security is implemented
 - This repository is intended for:
--- Cryptography learning
--- Security architecture discussions
--- Interview or portfolio demonstrations
--- Internal technical walkthroughs
+    - Cryptography learning
+    - Security architecture discussions
+    - Interview or portfolio demonstrations
+    - Internal technical walkthroughs
